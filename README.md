@@ -3,8 +3,6 @@
 
 ---
 
-# **README.md (Final GitHub Version)**
-
 **AI Document Assistant (RAG + Agent System)**
 Author: Rimjhim (Rémy) Singh
 
@@ -90,9 +88,9 @@ ai-document-assistant/
 └── .env.example
 ```
 
-## What This Repository Includes (Safe for Public Use)
+## What This Repository Includes 
 
-* Selective code snippets demonstrating core logic
+* Code snippets demonstrating core logic
 * High-level architectural documentation
 * A minimal demonstration version of the application
 * Screenshots of the working interface
@@ -119,7 +117,7 @@ ai-document-assistant/
 ## Purpose of This Project
 
 This project demonstrates my capability to design and build complete AI systems, including architectural planning, cost-efficient retrieval pipelines, agent-based reasoning, prompt design, and user-facing applications.
-It also serves as a supporting evidence artifact for my application under the **Global Talent Visa (OC3 – Significant Technical Contribution)** category.
+
 
 ## Author
 
