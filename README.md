@@ -1,4 +1,4 @@
-# Rimjhim AI Dicument Assistant
+# Rimjhim AI Document Assistant
 
 
 ---
