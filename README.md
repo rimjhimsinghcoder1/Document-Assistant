@@ -95,13 +95,6 @@ ai-document-assistant/
 * A minimal demonstration version of the application
 * Screenshots of the working interface
 
-## What Is Not Included (Protected IP)
-
-* Full agent chain implementations
-* Production-grade prompts
-* Full business logic
-* Proprietary optimisation layers
-
 ## Technology Stack
 
 * Python
@@ -113,10 +106,6 @@ ai-document-assistant/
 * Plotly
 * OpenAI API
 * Ollama
-
-## Purpose of This Project
-
-This project demonstrates my capability to design and build complete AI systems, including architectural planning, cost-efficient retrieval pipelines, agent-based reasoning, prompt design, and user-facing applications.
 
 
 ## Author
