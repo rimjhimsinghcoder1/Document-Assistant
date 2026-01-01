@@ -14,7 +14,7 @@ PDF Upload → Text Extraction → Chunking → Local Embeddings → Vector Data
                  User Query → Query Embedding → Semantic Search → Retrieved Context → Answer
 ```
 
-The agent layer operates above this workflow but is not detailed here for protection.
+The agent layer operates above this workflow .
 
 ---
 
@@ -90,9 +90,5 @@ All through a modular design.
 
 Includes fallback behaviour for queries. If any part of the toolchain fails, the system defaults to the basic retrieval-and-answer pipeline.
 
----
 
-# 4. Summary
-
-The architecture demonstrates a complete end-to-end information retrieval and grounded generation pipeline. It balances practicality, performance, and clarity while keeping proprietary elements protected. It can be extended with additional tooling, larger models, or domain-specific workflows without changing the core structure.
 
