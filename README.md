@@ -82,7 +82,6 @@ ai-document-assistant/
 ├── README.md
 ├── CODE_SNIPPETS.md
 ├── ARCHITECTURE.md
-├── app_demo.py
 ├── requirements.txt
 ├── screenshots/
 └── .env.example
