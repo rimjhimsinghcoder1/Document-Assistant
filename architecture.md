@@ -86,7 +86,7 @@ Supports switching between:
 
 All through a modular design.
 
-## 3.4 reliability
+## 3.4 Reliability
 
 Includes fallback behaviour for queries. If any part of the toolchain fails, the system defaults to the basic retrieval-and-answer pipeline.
 
