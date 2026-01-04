@@ -4,7 +4,7 @@
 ---
 
 **AI Document Assistant (RAG + Agent System)**
-Author: Rimjhim (Rémy) Singh
+Author: Rimjhim Singh (Rémy)
 
 ## Overview
 
@@ -18,7 +18,7 @@ The project includes:
 * A cost-efficient architecture using local embeddings
 * A user-facing application for PDF upload and semantic querying
 
-This repository contains a safe, selective version of the system suitable for public demonstration.
+
 
 ## Key Features
 
@@ -109,7 +109,7 @@ ai-document-assistant/
 
 ## Author
 
-Designed and implemented by **Rimjhim (Rémy) Singh**.
+Designed and implemented by **Rimjhim Singh (Rémy)**.
 
 ---
 
