@@ -2,7 +2,7 @@
 
 ## System Summary
 
-This document provides a high-level, architectural explanation of the AI Document Assistant. It includes the overall workflow, major components, and design reasoning, without exposing proprietary templates, advanced agent logic, or internal optimisation techniques.
+This document provides a high-level, architectural explanation of the AI Document Assistant. 
 
 ---
 
