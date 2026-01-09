@@ -1,4 +1,4 @@
-**Core Demonstration Snippets (High Level)**
+## **Core Demonstration Snippets (High Level)**
 
 ## 1. PDF Text Extraction
 
