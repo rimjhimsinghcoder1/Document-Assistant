@@ -1,8 +1,5 @@
 **Core Demonstration Snippets (High Level)**
 
-
----
-
 ## 1. PDF Text Extraction
 
 ```python
