@@ -1,10 +1,4 @@
-
-
----
-
-
-
-**Core Demonstration Snippets**
+**Core Demonstration Snippets (High Level)**
 
 
 ---
