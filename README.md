@@ -1,9 +1,9 @@
-# Rimjhim AI Document Assistant
+# Rimjhim AI Document Assistant 
 
 
 ---
 
-**AI Document Assistant (RAG + Agent System)**
+**AI Document Assistant (RAG + Agent System) (Website: https://rimjhimaikingdom.com/)**
 Author: Rimjhim Singh (Rémy)
 
 ## Overview
