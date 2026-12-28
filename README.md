@@ -1,10 +1,16 @@
-# Rimjhim AI Document Assistant 
-
+# Rimjhim AI Document Assistant
 
 ---
 
-**AI Document Assistant (RAG + Agent System) (Website: https://rimjhimaikingdom.com/)**
-Author: Rimjhim Singh (Rémy)
+**AI Document Assistant (RAG + Agentic AI System)**
+
+**Author & Developer:** Rimjhim Singh (Rémy)  
+**Research & Development Initiative:** Rikanverse – AI Research & Engineering Lab  
+**Product Ecosystem:** Rimjhim AI Kingdom®  
+**Website:** https://rimjhimaikingdom.com/
+
+---
+
 
 ## Overview
 
