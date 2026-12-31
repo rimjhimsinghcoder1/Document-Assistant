@@ -7,7 +7,7 @@
 **Author & Developer:** Rimjhim Singh (Rémy)  
 **Research & Development Initiative:** Rikanverse – AI Research & Engineering Lab  
 **Product Ecosystem:** Rimjhim AI Kingdom®  
-**Website:** https://rimjhimaikingdom.com/
+
 
 ---
 
